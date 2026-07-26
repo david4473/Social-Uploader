@@ -10,6 +10,11 @@
 !.yarn/releases
 !.yarn/versions
 
+/.impeccable
+/.cursor
+/.claude
+/.codex
+
 # testing
 /coverage
 
